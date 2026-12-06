@@ -1,0 +1,77 @@
+*{box-sizing:border-box;margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;-webkit-tap-highlight-color:transparent}
+body{background:url('https://telegra.ph') center/cover fixed;color:#fff8e1;padding:14px;--bg:rgba(28,22,16,.74);--c:rgba(46,38,28,.82);--a:#ffd54f;--b:rgba(255,213,79,.45);--m:rgba(32,26,19,.95);--glow:rgba(255,213,79,.28);transition:background .4s,color .4s}
+body.pink{--bg:rgba(48,18,36,.76);--c:rgba(72,26,54,.82);--a:#f9a8d4;--b:rgba(249,168,212,.45);--m:rgba(46,16,34,.95);--glow:rgba(244,114,182,.32);color:#fdf2f8}
+body.blue{--bg:rgba(14,28,52,.78);--c:rgba(24,46,84,.82);--a:#7dd3fc;--b:rgba(125,211,252,.45);--m:rgba(15,28,52,.95);--glow:rgba(56,189,248,.32);color:#f0f9ff}
+body.black{--bg:rgba(8,8,10,.84);--c:rgba(24,24,28,.86);--a:#f4f4f5;--b:rgba(255,255,255,.25);--m:rgba(16,16,20,.96);--glow:rgba(255,255,255,.18);color:#fafafa}
+body.green{--bg:rgba(14,38,24,.78);--c:rgba(24,62,38,.82);--a:#86efac;--b:rgba(134,239,172,.45);--m:rgba(14,38,22,.95);--glow:rgba(74,222,128,.3);color:#f0fdf4}
+.ov{position:fixed;inset:0;background:var(--bg);z-index:-1;transition:background .4s ease}
+.top{display:flex;justify-content:space-between;align-items:center;max-width:980px;margin:0 auto 14px}
+.btn{background:var(--c);border:1.5px solid var(--b);color:var(--a);border-radius:14px;padding:8px 14px;font-weight:700;cursor:pointer;backdrop-filter:blur(10px);box-shadow:0 4px 15px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.15);transition:transform .2s cubic-bezier(.34,1.56,.64,1),box-shadow .25s,background .25s}
+.btn:hover{border-color:var(--a);box-shadow:0 6px 20px var(--glow)}
+.btn:active{transform:scale(.9)}
+.logo{max-width:175px;border-radius:16px;filter:drop-shadow(0 6px 16px var(--glow));animation:floatLogo 3.6s ease-in-out infinite}
+.menu{position:fixed;top:0;left:-275px;width:255px;height:100%;background:var(--m);border-right:1.5px solid var(--b);border-radius:0 24px 24px 0;z-index:99;padding:18px;backdrop-filter:blur(16px);transition:left .36s cubic-bezier(.22,1,.36,1),box-shadow .36s;display:flex;flex-direction:column;gap:10px;overflow-y:auto}
+.menu.open{left:0;box-shadow:14px 0 40px rgba(0,0,0,.65)}
+.t-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.t-btn{padding:9px;border-radius:12px;border:1.5px solid rgba(255,255,255,.5);font-weight:700;font-size:12px;cursor:pointer;color:#fff;box-shadow:0 4px 12px rgba(0,0,0,.25);transition:transform .2s cubic-bezier(.34,1.56,.64,1)}
+.t-btn:active{transform:scale(.9)}
+.page{display:none;max-width:980px;margin:0 auto;animation:fadeSlide .35s cubic-bezier(.22,1,.36,1)}.page.act{display:block}
+.trade-row{display:flex;flex-direction:column;gap:14px}
+.box{background:var(--c);border:1.5px solid var(--b);border-radius:22px;padding:14px;margin-bottom:14px;box-shadow:0 10px 30px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.14);backdrop-filter:blur(12px);transition:border-color .35s,background .35s,box-shadow .35s}
+.trade-row .box{flex:1;margin-bottom:0}
+.st{text-align:center;font-weight:800;font-size:18px;border-color:var(--a);letter-spacing:.6px;box-shadow:0 6px 24px var(--glow),inset 0 1px 0 rgba(255,255,255,.18);transition:color .3s,transform .25s}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.slot{aspect-ratio:1/1;background:url('https://telegra.ph') center/cover rgba(0,0,0,.32);border:1.5px solid var(--b);border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:10px;text-align:center;position:relative;cursor:pointer;overflow:hidden;box-shadow:inset 0 2px 8px rgba(0,0,0,.35);transition:transform .22s cubic-bezier(.34,1.56,.64,1),border-color .25s,box-shadow .25s}
+.slot:hover{border-color:var(--a);box-shadow:0 0 14px var(--glow)}
+.slot:active{transform:scale(.91)}
+.slot img.pimg{width:56%;height:56%;object-fit:contain;margin-bottom:2px;filter:drop-shadow(0 3px 6px rgba(0,0,0,.45));animation:popBounce .35s cubic-bezier(.34,1.56,.64,1)}
+.badges{display:flex;gap:2px;position:absolute;bottom:4px;right:4px}.badges img{width:15px;border-radius:50%;filter:drop-shadow(0 1px 3px rgba(0,0,0,.6));animation:popBounce .3s ease}
+.mod{display:none;position:fixed;inset:0;background:rgba(0,0,0,.72);backdrop-filter:blur(8px);justify-content:center;align-items:center;z-index:100;padding:12px;animation:fadeIn .25s ease}
+.mbox{background:var(--m);border:1.5px solid var(--a);border-radius:24px;padding:15px;width:100%;max-width:460px;max-height:92vh;display:flex;flex-direction:column;box-shadow:0 20px 50px rgba(0,0,0,.65),0 0 25px var(--glow);animation:popIn .32s cubic-bezier(.34,1.56,.64,1)}
+.mods{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:8px 0;flex-shrink:0}
+.mbtn{background:rgba(255,255,255,.07);border:1.5px solid transparent;border-radius:12px;padding:6px;color:#fff;font-size:11px;font-weight:600;display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer;transition:transform .2s cubic-bezier(.34,1.56,.64,1),border-color .2s,background .2s,box-shadow .2s}
+.mbtn:hover{background:rgba(255,255,255,.12)}
+.mbtn:active{transform:scale(.88)}
+.mbtn.act{border-color:var(--a);background:rgba(255,255,255,.16);box-shadow:0 0 14px var(--glow)}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:6px;flex-shrink:0}
+.tab{background:rgba(255,255,255,.07);border:1px solid var(--b);color:#fff;padding:6px 12px;border-radius:12px;font-size:11px;font-weight:600;white-space:nowrap;cursor:pointer;transition:transform .2s cubic-bezier(.34,1.56,.64,1),background .25s,color .25s}
+.tab:active{transform:scale(.9)}
+.tab.act{background:var(--a);color:#111;font-weight:800;box-shadow:0 3px 12px var(--glow)}
+.g100{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:92px;gap:7px;overflow-y:auto;flex:1;min-height:140px;max-height:48vh;padding:3px}
+.card{height:92px;position:relative;background:url('https://telegra.ph') center/cover rgba(255,255,255,.07);border:1.5px solid var(--b);border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:10px;line-height:1.1;text-align:center;padding:4px;cursor:pointer;overflow:hidden;transition:transform .2s cubic-bezier(.34,1.56,.64,1),border-color .2s,box-shadow .2s;animation:fadeSlide .25s ease}
+.card:hover{border-color:var(--a);box-shadow:0 4px 12px var(--glow)}
+.card:active{transform:scale(.89)}
+.card img{width:35px;height:35px;object-fit:contain;margin-bottom:2px;filter:drop-shadow(0 2px 4px rgba(0,0,0,.4))}
+.hrt{position:absolute;top:4px;right:4px;width:22px;height:22px;border-radius:50%;background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.25);color:rgba(255,255,255,.65);font-size:12px;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:5;transition:transform .2s,background .2s,color .2s}
+.hrt.on{color:#ff4d8d;background:rgba(255,77,141,.22);border-color:#ff4d8d;box-shadow:0 0 10px rgba(255,77,141,.5);animation:heartPop .4s cubic-bezier(.34,1.56,.64,1)}
+.w-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.chg-row{display:flex;align-items:center;justify-content:space-between;background:rgba(0,0,0,.28);border:1px solid var(--b);border-radius:14px;padding:8px 12px;margin-top:8px;animation:fadeSlide .3s ease}
+.chg-left{display:flex;align-items:center;gap:10px}
+.chg-left img{width:38px;height:38px;object-fit:contain;filter:drop-shadow(0 2px 5px rgba(0,0,0,.5))}
+.chg-badge{padding:4px 10px;border-radius:10px;font-weight:800;font-size:13px}
+.chg-up{background:rgba(74,222,128,.18);color:#4ade80;border:1px solid rgba(74,222,128,.4)}
+.chg-dn{background:rgba(248,113,113,.18);color:#f87171;border:1px solid rgba(248,113,113,.4)}
+.inp{width:100%;padding:10px 14px;margin:5px 0;border-radius:14px;border:1.5px solid var(--b);background:rgba(0,0,0,.45);color:#fff;font-size:13px;flex-shrink:0;transition:border-color .25s,box-shadow .25s}
+.inp:focus{outline:none;border-color:var(--a);box-shadow:0 0 14px var(--glow)}
+
+@media(min-width:600px){
+  body{padding:20px}
+  .logo{max-width:210px}
+  .trade-row{flex-direction:row;gap:18px}
+  .w-grid{grid-template-columns:repeat(5,1fr);gap:10px}
+  .mbox{max-width:620px;padding:18px}
+  .g100{grid-template-columns:repeat(5,1fr);grid-auto-rows:96px;gap:8px}
+  .card{height:96px;font-size:11px}
+}
+@media(min-width:900px){
+  .w-grid{grid-template-columns:repeat(6,1fr)}
+  .mbox{max-width:720px}
+  .g100{grid-template-columns:repeat(6,1fr)}
+}
+
+@keyframes floatLogo{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes popIn{from{opacity:0;transform:scale(.86) translateY(18px)}to{opacity:1;transform:scale(1) translateY(0)}}
+@keyframes fadeSlide{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes popBounce{0%{opacity:0;transform:scale(.4)}70%{transform:scale(1.08)}100%{opacity:1;transform:scale(1)}}
+@keyframes heartPop{0%{transform:scale(1)}35%{transform:scale(1.48) rotate(-10deg)}70%{transform:scale(.9) rotate(6deg)}100%{transform:scale(1) rotate(0)}}
