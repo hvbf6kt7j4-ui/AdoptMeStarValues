@@ -1,0 +1,56 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Adopt Me Star Values — Trade Calculator & Pet Value List</title>
+<meta name="description" content="Accurate Adopt Me pet values and WFL trade calculator. Check Normal, Neon, Mega, Fly and Ride pet values before trading in Roblox.">
+<meta name="keywords" content="Adopt Me values, Adopt Me trade calculator, Adopt Me Star Values, Adopt Me pet value list">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="style.css"></head><body><div class="ov"></div>
+<div class="top"><button class="btn" onclick="mTog()">|||</button><img src="https://telegra.ph" class="logo"><div style="width:42px"></div></div>
+<div class="menu" id="menu"><b style="color:var(--a)">Menu</b>
+<button class="btn" onclick="go('calc')">Calculator</button>
+<button class="btn" onclick="go('wish')">Wishlist <span id="wCnt" style="opacity:.8"></span></button>
+<button class="btn" onclick="go('chg')">Last Changes</button>
+<button class="btn" onclick="go('info')">Info About Site</button>
+<b style="color:var(--a);margin-top:6px;font-size:13px">Theme:</b>
+<div class="t-grid">
+<button class="t-btn" style="background:#db2777" onclick="setTheme('pink')">Pink</button>
+<button class="t-btn" style="background:#0284c7" onclick="setTheme('blue')">Blue</button>
+<button class="t-btn" style="background:#171717" onclick="setTheme('black')">Black</button>
+<button class="t-btn" style="background:#16a34a" onclick="setTheme('green')">Green</button>
+</div>
+<button class="btn" style="font-size:12px" onclick="setTheme('')">Default (Gold)</button>
+<button class="btn" style="border-color:#f44;color:#f44;margin-top:auto" onclick="mTog()">Close</button></div>
+
+<div class="page act" id="p-calc"><div class="box st" id="stat">FAIR</div>
+<div class="trade-row">
+<div class="box"><div style="display:flex;justify-content:space-between"><b>Your Offer</b><b id="s1" style="color:var(--a)">0</b></div><div class="grid" id="g1"></div></div>
+<div class="box"><div style="display:flex;justify-content:space-between"><b>Their Offer</b><b id="s2" style="color:var(--a)">0</b></div><div class="grid" id="g2"></div></div>
+</div></div>
+
+<div class="page" id="p-wish">
+<div class="box st">Wishlist Total: <span id="wTot" style="color:var(--a)">0</span></div>
+<div class="box"><div style="display:flex;justify-content:space-between;align-items:center"><b>My Dream Pets</b><span style="font-size:12px;opacity:.75">Tap ♥ to remove</span></div>
+<div class="w-grid" id="wGrid"></div></div></div>
+
+<div class="page" id="p-chg">
+<div class="box st">Last Value Changes<div id="chgDate" style="font-size:12px;font-weight:500;opacity:.75;margin-top:4px"></div></div>
+<div class="box"><b>Updated Pets</b><div id="chgList"></div></div></div>
+
+<div class="page" id="p-info"><div class="box">
+<h3 style="color:var(--a);margin-bottom:8px">Adopt Me Star Values</h3>
+<p style="font-size:14px;line-height:1.5;margin-bottom:10px">Our site publishes reliable pet values for the game Adopt Me.</p>
+<p style="font-size:13px;line-height:1.5;opacity:.9">Use our trade calculator to compare offers with Normal, Neon, Mega, Fly, and Ride modifiers so you can easily check if a trade is a Win, Fair, or Lose before accepting in Roblox.</p>
+</div></div>
+
+<div class="mod" id="petMod"><div class="mbox"><b style="text-align:center;color:var(--a);margin-bottom:4px">Select Pet</b>
+<input class="inp" id="pSearch" placeholder="Search pet..." oninput="renderPets()">
+<div class="tabs" id="rTabs">
+<button class="tab act" onclick="setRty('All',this)">All</button>
+<button class="tab" onclick="setRty('Legendary',this)">Legendary</button>
+<button class="tab" onclick="setRty('Ultra-Rare',this)">Ultra-Rare</button>
+<button class="tab" onclick="setRty('Rare',this)">Rare</button>
+<button class="tab" onclick="setRty('Uncommon',this)">Uncommon</button>
+<button class="tab" onclick="setRty('Common',this)">Common</button>
+</div>
+<div class="mods"><button class="mbtn" id="bf" onclick="tMod('f')"><img src="https://telegra.ph" width="18" style="border-radius:50%">Fly</button><button class="mbtn" id="br" onclick="tMod('r')"><img src="https://telegra.ph" width="18" style="border-radius:50%">Ride</button><button class="mbtn" id="bn" onclick="tMod('n')"><img src="https://telegra.ph" width="18" style="border-radius:50%">Neon</button><button class="mbtn" id="bm" onclick="tMod('m')"><img src="https://telegra.ph" width="18" style="border-radius:50%">Mega</button></div>
+<div class="g100" id="pList"></div><button class="btn" style="margin-top:8px" onclick="closeM('petMod')">Close</button></div></div>
+<script src="pets.js"></script><script src="app.js"></script></body></html>
